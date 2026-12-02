@@ -20,7 +20,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -73,7 +73,7 @@ jobs:
         uses: taiki-e/install-action@v2
         with:
           tool: wasm-bindgen@${{ steps.wbg.outputs.version }}
-      - uses: mymindstorm/setup-emsdk@v14
+      - uses: emscripten-core/setup-emsdk@v16
         with:
           version: 7.0.0
       - run: sudo apt-get install -y ninja-build
