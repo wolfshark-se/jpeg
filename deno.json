@@ -1,0 +1,30 @@
+{
+  "name": "@wolfshark/jpeg",
+  "version": "0.0.0",
+  "license": "MIT",
+  "exports": "./dist/index.js",
+  "nodeModulesDir": "none",
+  "tasks": {
+    "build": "rm -rf dist && mkdir dist && cd crate && cargo build --release --target wasm32-unknown-emscripten && cp target/wasm32-unknown-emscripten/release/image_ops.js target/wasm32-unknown-emscripten/release/image_ops.wasm ../dist/ && cd .. && deno run -A npm:typescript@5.9.3/tsc -p tsconfig.json && sed -i 's/\\.ts\";$/.js\";/' dist/*.d.ts",
+    "test": "deno test src/",
+    "test:integration": "deno test --allow-read wasm.integration.test.ts"
+  },
+  "lint": {
+    "rules": {
+      "tags": [
+        "recommended"
+      ]
+    },
+    "exclude": [
+      "dist",
+      "third_party"
+    ]
+  },
+  "fmt": {
+    "lineWidth": 110,
+    "exclude": [
+      "dist",
+      "third_party"
+    ]
+  }
+}

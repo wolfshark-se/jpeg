@@ -1,0 +1,245 @@
+Third-party notices for @wolfshark/jpeg
+=======================================
+
+dist/image_ops.wasm and dist/image_ops.js contain code from the components
+listed below. Where a component offers a choice of licenses, the license used
+for this distribution is the one named here.
+
+This software is based in part on the work of the Independent JPEG Group.
+
+Build-time-only tools (Rust proc-macros, cmake, cc, TypeScript) are not part
+of the distributed files and are not listed.
+
+
+Components
+----------
+
+C/C++ (compiled into image_ops.wasm)
+  jpegli                 BSD-3-Clause (+ Google patent grant)  https://github.com/google/jpegli
+  Highway                BSD-3-Clause (chosen from Apache-2.0 OR BSD-3-Clause)
+                                                               https://github.com/google/highway
+  libjpeg-turbo headers  IJG License, BSD-3-Clause             https://github.com/libjpeg-turbo/libjpeg-turbo
+    (jpeglib.h, jmorecfg.h, jconfig.h, compiled into jpegli)
+
+Rust crates (compiled into image_ops.wasm)
+  adler2                 MIT
+  bitflags               MIT
+  bytemuck               MIT
+  byteorder-lite         MIT
+  cfg-if                 MIT
+  crc32fast              MIT
+  fast_image_resize      MIT
+  fdeflate               MIT
+  flate2                 MIT
+  image                  MIT
+  miniz_oxide            MIT
+  moxcms                 BSD-3-Clause
+  num-traits             MIT
+  png                    MIT
+  pxfm                   BSD-3-Clause
+  simd-adler32           MIT
+  thiserror              MIT
+  wasm-bindgen           MIT (also generated JS glue in image_ops.js)
+  wasm-bindgen-shared    MIT
+  zune-core              MIT
+  zune-jpeg              MIT
+  Rust standard library  MIT (core, alloc, std and the crates they bundle)
+
+Emscripten runtime (image_ops.js glue, system libraries in image_ops.wasm)
+  Emscripten             MIT (chosen from MIT OR NCSA)         https://github.com/emscripten-core/emscripten
+  musl libc              MIT
+  LLVM libc++, libc++abi, compiler-rt
+                         Apache-2.0 WITH LLVM-exception (no notice required
+                         for compiled forms)
+  dlmalloc               Public domain (CC0)
+
+
+================================================================================
+MIT License
+================================================================================
+
+Applies to the components marked MIT above, with these copyright notices:
+
+  adler2                 Copyright (C) Jonas Schievink
+  bitflags               Copyright (c) 2014 The Rust Project Developers
+  bytemuck               Copyright (c) 2019 Daniel "Lokathor" Gee.
+  byteorder-lite         Copyright (c) 2015 Andrew Gallant
+  cfg-if                 Copyright (c) 2014 Alex Crichton
+  crc32fast              Copyright (c) 2018 Sam Rijs, Alex Crichton and contributors
+  fast_image_resize      Copyright (c) 2021 Kirill Kuzminykh
+  fdeflate               Copyright (c) The image-rs Developers
+  flate2                 Copyright (c) 2014-2026 Alex Crichton
+  image                  Copyright (c) The image-rs Developers
+  miniz_oxide            Copyright 2013-2014 RAD Game Tools and Valve Software
+                         Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
+                         Copyright (c) 2017 Frommi
+                         Copyright (c) 2017-2024 oyvindln
+  num-traits             Copyright (c) 2014 The Rust Project Developers
+  png                    Copyright (c) 2015 nwin
+  simd-adler32           Copyright (c) 2021 Marvin Countryman
+  thiserror              Copyright (c) David Tolnay
+  wasm-bindgen           Copyright (c) 2014 Alex Crichton
+  wasm-bindgen-shared    Copyright (c) 2014 Alex Crichton
+  zune-core              Copyright (c) zune-image developers
+  zune-jpeg              Copyright (c) zune-image developers
+  Rust standard library  Copyright (c) The Rust Project Contributors
+  Emscripten             Copyright (c) 2010-2014 Emscripten authors, see AUTHORS file.
+  musl libc              Copyright (c) 2005-2020 Rich Felker, et al.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+================================================================================
+BSD 3-Clause License
+================================================================================
+
+Applies to the components marked BSD-3-Clause above (except libjpeg-turbo,
+whose text follows separately), with these copyright notices:
+
+  jpegli                 Copyright (c) the JPEG XL Project Authors.
+                         All rights reserved.
+  Highway                Copyright (c) The Highway Project Authors.
+                         All rights reserved.
+  moxcms                 Copyright (c) Radzivon Bartoshyk. All rights reserved.
+  pxfm                   Copyright (c) Radzivon Bartoshyk. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+================================================================================
+jpegli: Additional IP Rights Grant (Patents)
+================================================================================
+
+"This implementation" means the copyrightable works distributed by
+Google as part of the JPEG XL project.
+
+Google hereby grants to You a perpetual, worldwide, non-exclusive,
+no-charge, royalty-free, irrevocable (except as stated in this section)
+patent license to make, have made, use, offer to sell, sell, import,
+transfer and otherwise run, modify and propagate the contents of this
+implementation of JPEG XL, where such license applies only to those patent
+claims, both currently owned or controlled by Google and acquired in
+the future, licensable by Google that are necessarily infringed by this
+implementation of JPEG XL.  This grant does not include claims that would be
+infringed only as a consequence of further modification of this
+implementation.  If you or your agent or exclusive licensee institute or
+order or agree to the institution of patent litigation against any
+entity (including a cross-claim or counterclaim in a lawsuit) alleging
+that this implementation of JPEG XL or any code incorporated within this
+implementation of JPEG XL constitutes direct or contributory patent
+infringement, or inducement of patent infringement, then any patent
+rights granted to you under this License for this implementation of JPEG XL
+shall terminate as of the date such litigation is filed.
+
+
+================================================================================
+libjpeg-turbo: IJG License (from README.ijg, LEGAL ISSUES)
+================================================================================
+
+This software is based in part on the work of the Independent JPEG Group.
+
+The authors make NO WARRANTY or representation, either express or implied,
+with respect to this software, its quality, accuracy, merchantability, or
+fitness for a particular purpose.  This software is provided "AS IS", and you,
+its user, assume the entire risk as to its quality and accuracy.
+
+This software is copyright (C) 1991-2020, Thomas G. Lane, Guido Vollbeding.
+All Rights Reserved except as specified below.
+
+Permission is hereby granted to use, copy, modify, and distribute this
+software (or portions thereof) for any purpose, without fee, subject to these
+conditions:
+(1) If any part of the source code for this software is distributed, then this
+README file must be included, with this copyright and no-warranty notice
+unaltered; and any additions, deletions, or changes to the original files
+must be clearly indicated in accompanying documentation.
+(2) If only executable code is distributed, then the accompanying
+documentation must state that "this software is based in part on the work of
+the Independent JPEG Group".
+(3) Permission for use of this software is granted only if the user accepts
+full responsibility for any undesirable consequences; the authors accept
+NO LIABILITY for damages of any kind.
+
+These conditions apply to any software derived from or based on the IJG code,
+not just to the unmodified library.  If you use our work, you ought to
+acknowledge us.
+
+Permission is NOT granted for the use of any IJG author's name or company name
+in advertising or publicity relating to this software or products derived from
+it.  This software may be referred to only as "the Independent JPEG Group's
+software".
+
+We specifically permit and encourage the use of this software as the basis of
+commercial products, provided that all warranty or liability claims are
+assumed by the product vendor.
+
+
+================================================================================
+libjpeg-turbo: Modified (3-clause) BSD License
+================================================================================
+
+Copyright (C)2009-2023 D. R. Commander.  All Rights Reserved.
+Copyright (C)2015 Viktor Szathmáry.  All Rights Reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+- Redistributions of source code must retain the above copyright notice,
+  this list of conditions and the following disclaimer.
+- Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+- Neither the name of the libjpeg-turbo Project nor the names of its
+  contributors may be used to endorse or promote products derived from this
+  software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS",
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.

@@ -1,0 +1,23 @@
+{
+  "name": "@wolfshark/jpeg",
+  "version": "0.0.0",
+  "description": "Resize, denoise and JPEG-encode decoded image samples. Rust compiled to wasm.",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./wasm": "./dist/image_ops.wasm"
+  },
+  "scripts": {
+    "build": "deno task build",
+    "test": "deno task test",
+    "test:integration": "deno task test:integration"
+  }
+}

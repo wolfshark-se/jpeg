@@ -1,0 +1,13 @@
+[target.wasm32-unknown-emscripten]
+rustflags = [
+  "-Ctarget-feature=+simd128",
+  "-Crelocation-model=static",
+  "-Clink-arg=-sWASM_BINDGEN",
+  "-Clink-arg=-Wno-experimental",
+  "-Clink-arg=-sMODULARIZE",
+  "-Clink-arg=-sEXPORT_ES6",
+  "-Clink-arg=-sALLOW_MEMORY_GROWTH",
+  "-Clink-arg=-sSTACK_SIZE=1MB",
+  "-Clink-arg=-sFILESYSTEM=0",
+  "-Clink-arg=-sEXPORT_NAME=createImageOps",
+]
